@@ -19,7 +19,7 @@ Don't have an account? [Create a free NorthFloe account](https://app.northfloe.c
 
 Then run `/mcp`, choose `northfloe` and **Authenticate** (or just ask about your project).
 
-If you already added NorthFloe as a custom connector, you can remove that connector: the plugin includes the same connection.
+If you already added NorthFloe as a custom connector in Claude, remove it so you don't have two connections. In Claude Code, if a folder already has a NorthFloe server with the same address (`https://app.northfloe.com/mcp`), Claude Code keeps yours and hides the plugin's; the skills then use your existing connection.
 
 ## Skills
 
