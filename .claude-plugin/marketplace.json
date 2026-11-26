@@ -1,0 +1,20 @@
+{
+  "name": "northfloe",
+  "owner": {
+    "name": "NorthFloe",
+    "url": "https://northfloe.com"
+  },
+  "metadata": {
+    "description": "The NorthFloe plugin for Claude: run feature delivery (requirements, specs, tasks, test runs) with NorthFloe from Claude.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "northfloe",
+      "source": "./plugins/northfloe",
+      "description": "Connect Claude to NorthFloe and use skills to write requirements, specs, build tasks and record test runs.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

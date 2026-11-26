@@ -1,0 +1,23 @@
+{
+  "name": "northfloe",
+  "displayName": "NorthFloe",
+  "description": "Connect Claude to NorthFloe, the delivery portal for consulting firms, and use skills to write requirements, draft specs, build tasks with their PRs, record test runs and keep code maps current.",
+  "version": "1.0.0",
+  "author": {
+    "name": "NorthFloe",
+    "url": "https://northfloe.com"
+  },
+  "homepage": "https://docs.northfloe.com/guides/ai/connect-claude/",
+  "repository": "https://github.com/northfloe/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "project-management",
+    "requirements",
+    "specs",
+    "tasks",
+    "testing",
+    "consulting"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://northfloe.com/privacy"
+}
