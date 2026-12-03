@@ -31,6 +31,7 @@ If you already added NorthFloe as a custom connector in Claude, remove it so you
 | `next-task` | Developer (Claude Code) | "Pick up my next NorthFloe task." |
 | `record-run` | QA, Developer | "Record REQ-12/TC3 as passed: the checkout test passed in CI, here's the link." |
 | `sync-code-map` | Developer (Claude Code) | "Update the code maps for the modules this branch touched." |
+| `onboard-project` | Firm users (Claude Code) | "Document this codebase in NorthFloe: modules, code maps and Project Docs." |
 
 What Claude can do depends on your role on the connected project, the same as in the NorthFloe app. Decisions stay with people: Claude never signs off a requirement, approves a spec or task, verifies a test run or accepts a feature. When a step needs someone, the skill says who and where in NorthFloe.
 
