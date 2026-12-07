@@ -1,8 +1,8 @@
 {
   "name": "northfloe",
   "displayName": "NorthFloe",
-  "description": "Connect Claude to NorthFloe, the delivery portal for consulting firms, and use skills to document an existing codebase, write requirements, draft specs, build tasks with their PRs, record test runs and keep code maps current.",
-  "version": "1.1.0",
+  "description": "Connect Claude to NorthFloe, the delivery portal for consulting firms, and use skills to document an existing codebase, write requirements, draft specs, build tasks with their PRs, record test runs, run ops runbooks and keep code maps current.",
+  "version": "1.2.0",
   "author": {
     "name": "NorthFloe",
     "url": "https://northfloe.com"
@@ -16,7 +16,8 @@
     "specs",
     "tasks",
     "testing",
-    "consulting"
+    "consulting",
+    "runbooks"
   ],
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://northfloe.com/privacy"
