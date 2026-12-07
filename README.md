@@ -40,7 +40,8 @@ What Claude can do depends on your role on the connected project, the same as in
 
 - It connects to one server only: NorthFloe's MCP server at `https://app.northfloe.com/mcp`, over HTTPS, after you sign in with OAuth.
 - Claude sends that server the tool calls the skills make (for example reading a feature or saving a spec draft) and receives your project's data back.
-- Nothing else is fetched or sent. The plugin has no scripts, no hooks, no telemetry and stores no credentials; Claude keeps the sign-in.
+- Nothing else is fetched or sent. The plugin has no telemetry and stores no credentials; Claude keeps the sign-in.
+- **One local hook (Claude Code only, from 1.3.0).** After Claude submits a NorthFloe spec, task, test case or test run, `hooks/ai-usage.mjs` reads this session's transcript on your machine, adds up the tokens the session used since its last report (per model: input, output, cache read, cache write), and gives Claude those numbers to report with NorthFloe's `report_ai_usage` tool. The hook itself makes no network calls and reads no credentials; the only file it writes is a small marker per session in Claude Code's plugin data folder (`ai-usage/<session>.json`, the transcript line it counted up to), so nothing is counted twice. The report then goes to NorthFloe like any other tool call, and shows on the feature's AI Ledger, which only the firm sees. To turn it off, disable the plugin's hooks in Claude Code.
 
 You can see and revoke the connection any time on the project's **AI** page in NorthFloe (Tokens, "Connected via Claude sign-in").
 
