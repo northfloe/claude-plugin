@@ -30,6 +30,7 @@ If you already added NorthFloe as a custom connector in Claude, remove it so you
 | `write-spec` | Architect, Developer | "Draft the spec for REQ-12." |
 | `next-task` | Developer (Claude Code) | "Pick up my next NorthFloe task." |
 | `record-run` | QA, Developer | "Record REQ-12/TC3 as passed: the checkout test passed in CI, here's the link." |
+| `run-runbook` | Firm users allowed to run it (Claude Code) | "Run RB-1 on staging." |
 | `sync-code-map` | Developer (Claude Code) | "Update the code maps for the modules this branch touched." |
 | `onboard-project` | Firm users (Claude Code) | "Document this codebase in NorthFloe: modules, code maps and Project Docs." |
 
