@@ -11,6 +11,6 @@ Needs the NorthFloe tools `save_spec` and `submit_spec`. If they aren't availabl
 2. Call `get_feature` for it, then `get_project_doc` for "architecture", "tech-stack" and "conventions". If a code repository is open, read the code where the change lands.
 3. If the feature has modules, call `list_features` for each module and read the related features that matter with `get_feature` and `get_spec`, so the design fits earlier work.
 4. Write the spec as Markdown: the components that change and how, data and API changes, and how each acceptance criterion will be met. Describe the change, not the whole system.
-5. Call `save_spec` (no version for a new spec; otherwise the version from `get_spec`), show the person the draft, and call `submit_spec` with the returned version only when they agree.
+5. Call `save_spec` (no version for a new spec; otherwise the version from `get_spec`), show the person the draft, and call `submit_spec` with the returned version only when they agree. If the plugin's hook then adds a note with this session's token counts, report them with `report_ai_usage` exactly as given, one call per model (they show on the feature's AI Ledger, firm only).
 
 Approval is a human decision in the NorthFloe app: finish by saying "Waiting for the Architect to approve the spec in NorthFloe."

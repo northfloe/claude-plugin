@@ -1,0 +1,17 @@
+{
+  "description": "After Claude submits a NorthFloe spec, task, test case or test run, count the tokens this session used since the last report (from the local transcript) and ask Claude to report them with report_ai_usage. The hook itself sends nothing anywhere.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": ".*__(submit_task|submit_spec|record_test_run|submit_test_case)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ai-usage.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -12,6 +12,6 @@ Needs a code repository (Claude Code) and the NorthFloe tools `get_task_context`
 3. If the context lists related features, read those that matter with `get_feature` and `get_spec`.
 4. Call `start_task` with the version from `get_task_context`.
 5. Implement only this task in this repository, with tests for its acceptance criteria. One PR for the task.
-6. Call `submit_task` with the PR URL and the version `start_task` returned.
+6. Call `submit_task` with the PR URL and the version `start_task` returned. If the plugin's hook then adds a note with this session's token counts, report them with `report_ai_usage` exactly as given, one call per model (they show on the feature's AI Ledger, firm only).
 
 Review is a human decision in the NorthFloe app: finish by saying "Waiting for the Architect to review the task in NorthFloe."
