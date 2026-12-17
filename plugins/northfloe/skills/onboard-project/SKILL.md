@@ -18,4 +18,4 @@ Needs a code repository (Claude Code) and the NorthFloe tools `save_project_doc`
 9. **Don't overwrite.** Skip a doc that has a `signedOffVersion`, is `IN_REVIEW`, or was last saved by a person (`currentVersion` above 0 and `viaAgent` false), and a code map whose last version didn't come over MCP, unless the person names it and says to replace it. Running this again touches only placeholders and earlier agent drafts.
 10. **Hand over.** Save each doc with `save_project_doc` (the version from `list_project_docs` or the last save). Show a summary: each doc and code map as created, updated or skipped, the open questions left, and any modules proposed for the Project Manager. Only when the person agrees, call `submit_project_doc` for the finished drafts.
 
-Sign-off is a human decision in the NorthFloe app: finish by saying "Waiting for the client to sign off the Business docs and the Architect the Technical docs in NorthFloe."
+Sign-off is the reviewers' decision, and isn't part of onboarding: finish by saying "Waiting for the client to sign off the Business docs and the Architect the Technical docs in NorthFloe, or from their own connected Claude."

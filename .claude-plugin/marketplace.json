@@ -12,8 +12,8 @@
     {
       "name": "northfloe",
       "source": "./plugins/northfloe",
-      "description": "Connect Claude to NorthFloe and use skills to document an existing codebase, write requirements, specs, build tasks and record test runs.",
-      "version": "1.3.0",
+      "description": "Connect Claude to NorthFloe and use skills to document an existing codebase, write requirements, specs, build tasks, record test runs, and approve and sign off work.",
+      "version": "1.4.0",
       "category": "productivity"
     }
   ]

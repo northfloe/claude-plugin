@@ -13,4 +13,4 @@ Needs the NorthFloe tools `save_spec` and `submit_spec`. If they aren't availabl
 4. Write the spec as Markdown: the components that change and how, data and API changes, and how each acceptance criterion will be met. Describe the change, not the whole system.
 5. Call `save_spec` (no version for a new spec; otherwise the version from `get_spec`), show the person the draft, and call `submit_spec` with the returned version only when they agree. If the plugin's hook then adds a note with this session's token counts, report them with `report_ai_usage` exactly as given, one call per model (they show on the feature's AI Ledger, firm only).
 
-Approval is a human decision in the NorthFloe app: finish by saying "Waiting for the Architect to approve the spec in NorthFloe."
+Approval is the Architect's decision, and isn't part of writing the spec: finish by saying "Waiting for the Architect to approve the spec in NorthFloe, or from their own connected Claude."
