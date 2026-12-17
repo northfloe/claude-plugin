@@ -30,11 +30,21 @@ If you already added NorthFloe as a custom connector in Claude, remove it so you
 | `write-spec` | Architect, Developer | "Draft the spec for REQ-12." |
 | `next-task` | Developer (Claude Code) | "Pick up my next NorthFloe task." |
 | `record-run` | QA, Developer | "Record REQ-12/TC3 as passed: the checkout test passed in CI, here's the link." |
+| `approve` | Project Manager, Architect, client | "Show me the spec of REQ-12 and approve it." / "Sign off REQ-12 for me." |
 | `run-runbook` | Firm users allowed to run it (Claude Code) | "Run RB-1 on staging." |
 | `sync-code-map` | Developer (Claude Code) | "Update the code maps for the modules this branch touched." |
 | `onboard-project` | Firm users (Claude Code) | "Document this codebase in NorthFloe: modules, code maps and Project Docs." |
 
-What Claude can do depends on your role on the connected project, the same as in the NorthFloe app. Decisions stay with people: Claude never signs off a requirement, approves a spec or task, verifies a test run or accepts a feature. When a step needs someone, the skill says who and where in NorthFloe.
+What Claude can do depends on your role on the connected project, the same as in the NorthFloe app. When a step needs someone else, the skill says who.
+
+## Approvals and sign-offs
+
+From 1.4.0, Claude can approve, send back and sign off for you, if your role can in the NorthFloe app:
+
+- **A sign-off made through Claude is your own.** It's recorded under your name and counts the same as one made in the app. Your firm sees that it came through an agent.
+- **Sign-off takes two steps.** NorthFloe returns a text saying what you are signing and what it does, with a code that works once, for 10 minutes. The `approve` skill shows you the text and sends the code only after you say yes. The code can't prove that you read the text: if you let Claude Code run tools without asking you, it could make both calls on its own.
+- **Connections made before approvals were added can't approve.** Connect again, or create a new token, to turn it on.
+- **Verifying test runs and accepting a feature** stay in the NorthFloe app.
 
 ## What this plugin sends and fetches
 

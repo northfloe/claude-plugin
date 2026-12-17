@@ -14,4 +14,4 @@ Needs the NorthFloe tools `create_feature`, `add_story` and `add_acceptance_crit
 5. Show the draft (call `get_feature`) and make the changes the person asks for with `save_feature`, `update_story`, `update_acceptance_criterion` or the delete tools.
 6. Only when the PM agrees, call `submit_feature`.
 
-Sign-off is a human decision in the NorthFloe app: finish by saying "Waiting for the PM and the client to sign off the requirement in NorthFloe."
+Sign-off is the PM's and the client's decision, and isn't part of writing the requirement: finish by saying "Waiting for the PM and the client to sign off the requirement in NorthFloe, or from their own connected Claude."
